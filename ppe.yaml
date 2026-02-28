@@ -1,0 +1,7 @@
+train: dataset/train/images
+val: dataset/val/images
+
+nc: 2
+names:
+  - no_helmet
+  - no_vest
